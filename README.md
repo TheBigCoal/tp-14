@@ -3,8 +3,6 @@ Nombre: Valentin Chacon
 Materia:Base de Datos 1 – IPET 247 – 2025
 Trabajo Práctico N°14
 
-Descripción del Proyecto
-
 Este proyecto implementa la base de datos del sistema CineDB, diseñada para gestionar:
 
 Usuarios del cine
